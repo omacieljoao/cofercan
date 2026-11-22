@@ -46,19 +46,32 @@
 }
 
 .header__nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
   display: none;
+  flex-direction: column;
+  width: 100%;
+  padding: 0.5rem 1rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: var(--color-orange);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.header__nav--open {
+  display: flex;
 }
 
 .header__link {
-  padding: 0.25rem 0;
-  border-bottom: 2px solid transparent;
+  padding: 0.875rem 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
   color: #fff;
   font-family: var(--font-heading);
   font-size: 0.875rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-decoration: none;
-  transition: color 0.2s;
+  transition: color 0.2s, border-color 0.2s;
 }
 
 .header__link:hover {
@@ -69,16 +82,90 @@
   border-bottom-color: #fff;
 }
 
+.header__menu-cta {
+  margin-top: 1.25rem;
+}
+
+.header__cta {
+  display: none;
+}
+
+.header__toggle {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.25rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+}
+
+.header__toggle-bar {
+  display: block;
+  width: 1.375rem;
+  height: 2px;
+  background-color: #fff;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.header__toggle--open .header__toggle-bar--top {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.header__toggle--open .header__toggle-bar--middle {
+  opacity: 0;
+}
+
+.header__toggle--open .header__toggle-bar--bottom {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
 @media (min-width: 640px) {
   .header__logo {
     height: 2.75rem;
+  }
+
+  .header__nav {
+    padding: 0.5rem 1.5rem 1.5rem;
   }
 }
 
 @media (min-width: 768px) {
   .header__nav {
+    position: static;
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 2rem;
+    width: auto;
+    padding: 0;
+    border-top: 0;
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  .header__link {
+    padding: 0.25rem 0;
+    border-bottom-color: transparent;
+  }
+
+  .header__link--active {
+    border-bottom-color: #fff;
+  }
+
+  .header__menu-cta {
+    display: none;
+  }
+
+  .header__cta {
+    display: block;
+  }
+
+  .header__toggle {
+    display: none;
   }
 }
