@@ -6,6 +6,7 @@
   min-height: 92vh;
   padding-top: 6rem;
   overflow: hidden;
+  overflow: clip;
   background-color: var(--color-graphite);
   background-image: radial-gradient(circle at 75% 20%, rgba(237, 87, 44, 0.45) 0%, transparent 60%),
     linear-gradient(to right, rgba(237, 87, 44, 0.12) 1px, transparent 1px),

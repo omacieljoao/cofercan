@@ -2,6 +2,7 @@
   position: relative;
   padding: 6rem 0;
   overflow: hidden;
+  overflow: clip;
   border-bottom: 1px solid rgba(169, 204, 221, 0.5);
   background-color: rgba(234, 243, 248, 0.5);
 }
