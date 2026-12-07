@@ -15,5 +15,8 @@ export const COMPANY = {
   email: 'cofercan@cofercan.com.br',
   cnpj: '88.583.210/0001-52',
   headquarters: 'Av. Guilherme Schell, 940 - Bairro Rio Branco, Canoas/RS',
-  branches: 'Esteio/RS e Pelotas/RS',
+  branches: [
+    { name: 'Esteio/RS', address: 'RS-118, 2321 - Parque Tamandaré, Esteio - RS, 93280-970' },
+    { name: 'Pelotas/RS', address: 'BR-116, 6380 - Lindóia, Pelotas - RS' },
+  ],
 }

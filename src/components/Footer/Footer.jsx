@@ -75,10 +75,12 @@ function Footer() {
                   <strong className="footer__address-label">Matriz Canoas/RS:</strong>
                   {COMPANY.headquarters}
                 </p>
-                <p>
-                  <strong className="footer__address-label">Filiais no RS:</strong>
-                  {COMPANY.branches}
-                </p>
+                {COMPANY.branches.map((branch) => (
+                  <p key={branch.name}>
+                    <strong className="footer__address-label">Filial {branch.name}:</strong>
+                    {branch.address}
+                  </p>
+                ))}
               </address>
             </div>
           </div>
