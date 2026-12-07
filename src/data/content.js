@@ -23,7 +23,7 @@ export const QUOTE_PRODUCTS = [
   { value: 'Telhas Termoacústicas', label: 'Telhas Termoacústicas' },
   { value: 'Tubos de Aço (Quadrado/Redondo/Retangular)', label: 'Tubos de Aço' },
   { value: 'Vigas e Perfis Estruturais', label: 'Vigas e Perfis (I, U, W)' },
-  { value: 'Chapas de Aço / Corte sob Medida', label: 'Chapas de Aço' },
+  { value: 'Chapas de Aço', label: 'Chapas de Aço' },
   { value: 'Vergalhões e Malhas', label: 'Vergalhões e Malhas' },
   { value: 'Cumeeiras e Acessórios', label: 'Cumeeiras e Acessórios' },
 ]
@@ -50,8 +50,8 @@ export const APPLICATIONS = [
 
 export const LOGISTICS_STEPS = [
   {
-    title: 'PRODUÇÃO E CORTE',
-    text: 'Controle direto sobre cortes, espessuras e perfis siderúrgicos com máximo padrão de acabamento.',
+    title: 'ESTOQUE E DISTRIBUIÇÃO',
+    text: 'Variedade de produtos siderúrgicos, bitolas e perfis para atender a necessidade do seu projeto.',
   },
   {
     title: 'FROTA E LOGÍSTICA',
@@ -62,7 +62,7 @@ export const LOGISTICS_STEPS = [
     text: 'Suporte especializado para ajudar você a escolher as bitolas e complementos exatos da cobertura.',
   },
   {
-    title: 'SOLUÇÕES SOB MEDIDA',
-    text: 'Materiais fornecidos com tolerância mínima para evitar desperdícios no canteiro de obras.',
+    title: 'ORÇAMENTO PRECISO',
+    text: 'Ajudamos a definir quantidades e especificações para evitar desperdícios no canteiro de obras.',
   },
 ]

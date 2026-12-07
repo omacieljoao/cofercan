@@ -34,7 +34,7 @@ function Applications() {
               DA RESIDÊNCIA AO GRANDE GALPÃO INDUSTRIAL
             </h2>
             <p className="applications__text">
-              A Cofercan atende diferentes escalas de projeto com materiais, espessuras e cortes definidos para cada
+              A Cofercan atende diferentes escalas de projeto com materiais, espessuras e bitolas indicadas para cada
               necessidade construtiva.
             </p>
             <ul className="applications__list">

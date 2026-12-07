@@ -15,7 +15,7 @@ function Logistics() {
             </h2>
           </div>
           <p className="logistics__lead">
-            Produção, orientação técnica e logística integradas para dar mais previsibilidade e pontualidade ao seu
+            Estoque, orientação técnica e logística integrados para dar mais previsibilidade e pontualidade ao seu
             projeto.
           </p>
         </header>
@@ -36,14 +36,14 @@ function Logistics() {
           <div className="logistics__banner-media">
             <img
               className="logistics__banner-image"
-              src={images['corte-aco-industria']}
-              alt="Corte transversal de aço na indústria"
+              src={images['estrutura-cofercan']}
+              alt="Estrutura e logística da Cofercan"
               loading="lazy"
               decoding="async"
             />
           </div>
           <div className="logistics__banner-content">
-            <span className="logistics__banner-label">PRODUÇÃO + LOGÍSTICA</span>
+            <span className="logistics__banner-label">ESTOQUE + LOGÍSTICA</span>
             <h3 className="logistics__banner-title">MAIS CONTROLE EM CADA ETAPA.</h3>
           </div>
         </div>

@@ -58,6 +58,7 @@ a {
   color: inherit;
 }
 
+ol,
 ul {
   list-style: none;
 }

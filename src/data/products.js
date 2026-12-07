@@ -35,8 +35,8 @@ export const PRODUCTS = [
   },
   {
     id: 'chapas-aco',
-    title: 'CHAPAS DE AÇO E CORTE SOB MEDIDA',
-    alt: 'Chapas de aço com corte sob medida Cofercan',
+    title: 'CHAPAS DE AÇO',
+    alt: 'Chapas de aço Cofercan',
     description:
       'Chapas finas a quente, a frio, galvanizadas, xadrez e perfis dobrados para serralheria e indústria mecânica.',
     image: 'produto-chapas-aco',
