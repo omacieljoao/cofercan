@@ -74,8 +74,6 @@
   color: #fff;
   font-weight: 700;
   gap: 0.5rem;
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
 }
 
 .button--outline:hover {
