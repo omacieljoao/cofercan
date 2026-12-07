@@ -77,8 +77,6 @@
 
 .hero__highlight {
   color: var(--color-orange);
-  text-decoration: underline wavy;
-  text-decoration-color: rgba(237, 87, 44, 0.4);
 }
 
 .hero__description {
