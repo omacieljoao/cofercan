@@ -35,16 +35,20 @@
   border: 1px solid rgba(169, 204, 221, 0.6);
   background-color: #fff;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.history__viewport--dragging {
+  cursor: grabbing;
 }
 
 .history__track {
   display: flex;
   width: max-content;
-  animation: history-scroll 50s linear infinite;
-}
-
-.history__viewport:hover .history__track {
-  animation-play-state: paused;
+  will-change: transform;
 }
 
 .history__item {
@@ -57,16 +61,7 @@
   height: 13rem;
   border-radius: 0.25rem;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
-}
-
-@keyframes history-scroll {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
+  pointer-events: none;
 }
 
 @media (min-width: 640px) {
@@ -80,15 +75,5 @@
 
   .history__image {
     height: 16rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .history__viewport {
-    overflow-x: auto;
-  }
-
-  .history__track {
-    animation: none;
   }
 }
