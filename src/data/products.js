@@ -27,28 +27,29 @@ export const PRODUCTS = [
   },
   {
     id: 'vigas-perfis',
-    title: 'VIGAS E PERFIS ESTRUTURAIS',
-    alt: 'Vigas e perfis estruturais de aço Cofercan',
-    description: 'Perfis I, U, W, cantoneiras e barras chatas com precisão dimensional para galpões e mezaninos pesados.',
-    image: 'produto-vigas-perfis',
-    quoteName: 'Vigas e Perfis',
+    title: 'LINHA INDUSTRIAL',
+    alt: 'Cantoneiras de aço empilhadas no estoque da Cofercan',
+    description:
+      'Vigas, cantoneiras, barras chatas, ferros redondos laminados e trefilados para estruturas, galpões e indústria.',
+    image: 'produto-linha-industrial',
+    quoteName: 'Linha Industrial (vigas, cantoneiras, barras e ferros)',
   },
   {
     id: 'chapas-aco',
     title: 'CHAPAS DE AÇO',
-    alt: 'Chapas de aço Cofercan',
+    alt: 'Pilha de chapas de aço perfiladas no estoque da Cofercan',
     description:
       'Chapas finas a quente, a frio, galvanizadas, xadrez e perfis dobrados para serralheria e indústria mecânica.',
     image: 'produto-chapas-aco',
     quoteName: 'Chapas de Aço',
   },
   {
-    id: 'cumeeiras-acessorios',
-    title: 'CUMEEIRAS E ACESSÓRIOS',
-    alt: 'Cumeeiras, rufos e fixadores para cobertura Cofercan',
+    id: 'vergalhoes-construcao-civil',
+    title: 'VERGALHÕES E CONSTRUÇÃO CIVIL',
+    alt: 'Feixes de vergalhões de aço no estoque da Cofercan',
     description:
-      'Complementos essenciais para vedação, parafusos autobrocantes, rufos e montagem completa de coberturas.',
-    image: 'produto-cumeeiras-acessorios',
-    quoteName: 'Acessórios e Cumeeiras',
+      'Vergalhões, telas e malhas em aço para fundações, lajes e estruturas de concreto armado da sua obra.',
+    image: 'produto-vergalhoes',
+    quoteName: 'Vergalhões e Construção Civil',
   },
 ]

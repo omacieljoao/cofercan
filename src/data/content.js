@@ -22,10 +22,9 @@ export const QUOTE_PRODUCTS = [
   { value: 'Telhas Metálicas TP-40 / Onduladas', label: 'Telhas Metálicas' },
   { value: 'Telhas Termoacústicas', label: 'Telhas Termoacústicas' },
   { value: 'Tubos de Aço (Quadrado/Redondo/Retangular)', label: 'Tubos de Aço' },
-  { value: 'Vigas e Perfis Estruturais', label: 'Vigas e Perfis (I, U, W)' },
+  { value: 'Linha Industrial (Vigas, Cantoneiras, Barras e Ferros)', label: 'Linha Industrial' },
   { value: 'Chapas de Aço', label: 'Chapas de Aço' },
-  { value: 'Vergalhões e Malhas', label: 'Vergalhões e Malhas' },
-  { value: 'Cumeeiras e Acessórios', label: 'Cumeeiras e Acessórios' },
+  { value: 'Vergalhões e Construção Civil', label: 'Vergalhões e Construção Civil' },
 ]
 
 export const QUOTE_APPLICATIONS = [
