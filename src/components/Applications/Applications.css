@@ -80,17 +80,6 @@
   clip-path: var(--chamfer-card);
 }
 
-.applications__count {
-  position: absolute;
-  top: 1.5rem;
-  right: 2rem;
-  color: rgba(169, 204, 221, 0.6);
-  font-family: var(--font-heading);
-  font-size: 2.25rem;
-  font-weight: 800;
-  user-select: none;
-}
-
 .applications__title {
   margin-bottom: 1rem;
   color: var(--color-slate-900);

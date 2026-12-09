@@ -4,6 +4,7 @@ export const HEADER_LINKS = [
   { label: 'INÍCIO', href: '#inicio' },
   { label: 'PRODUTOS', href: '#produtos' },
   { label: 'QUEM SOMOS', href: '#quem-somos' },
+  { label: 'NOSSA HISTÓRIA', href: '#historia' },
   { label: 'CONTATO', href: '#contato' },
 ]
 

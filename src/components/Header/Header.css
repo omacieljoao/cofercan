@@ -61,6 +61,7 @@
 }
 
 .header__link {
+  white-space: nowrap;
   padding: 0.875rem 0;
   border-bottom: 2px solid rgba(255, 255, 255, 0.2);
   color: #fff;
@@ -132,7 +133,7 @@
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .header__nav {
     position: static;
     display: flex;

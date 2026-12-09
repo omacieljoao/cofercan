@@ -26,9 +26,6 @@ function Applications() {
           </figure>
 
           <div className="applications__card">
-            <span className="applications__count" aria-hidden="true">
-              {String(APPLICATIONS.length).padStart(2, '0')}
-            </span>
             <Eyebrow>APLICAÇÕES</Eyebrow>
             <h2 className="applications__title" id="applications-title">
               DA RESIDÊNCIA AO GRANDE GALPÃO INDUSTRIAL

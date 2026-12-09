@@ -1,5 +1,5 @@
 import images from '../../images'
-import { COMPANY } from '../../data/company'
+import { COMPANY, buildMapsUrl } from '../../data/company'
 import { FOOTER_LINKS } from '../../data/navigation'
 import { buildWhatsAppUrl } from '../../utils/whatsapp'
 import './Footer.css'
@@ -73,12 +73,16 @@ function Footer() {
               <address className="footer__address">
                 <p>
                   <strong className="footer__address-label">Matriz Canoas/RS:</strong>
-                  {COMPANY.headquarters}
+                  <a className="footer__address-link" href={buildMapsUrl(COMPANY.headquarters)} target="_blank" rel="noopener noreferrer">
+                    {COMPANY.headquarters}
+                  </a>
                 </p>
                 {COMPANY.branches.map((branch) => (
                   <p key={branch.name}>
                     <strong className="footer__address-label">Filial {branch.name}:</strong>
-                    {branch.address}
+                    <a className="footer__address-link" href={buildMapsUrl(branch.address)} target="_blank" rel="noopener noreferrer">
+                      {branch.address}
+                    </a>
                   </p>
                 ))}
               </address>
