@@ -4,6 +4,7 @@ import Products from './components/Products/Products'
 import About from './components/About/About'
 import Applications from './components/Applications/Applications'
 import Logistics from './components/Logistics/Logistics'
+import History from './components/History/History'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
 
@@ -17,6 +18,7 @@ function App() {
         <About />
         <Applications />
         <Logistics />
+        <History />
         <Contact />
       </main>
       <Footer />

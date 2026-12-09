@@ -1,4 +1,4 @@
-export const SECTION_IDS = ['inicio', 'produtos', 'quem-somos', 'aplicacoes', 'estrutura', 'contato']
+export const SECTION_IDS = ['inicio', 'produtos', 'quem-somos', 'aplicacoes', 'estrutura', 'historia', 'contato']
 
 export const HEADER_LINKS = [
   { label: 'INÍCIO', href: '#inicio' },
@@ -12,4 +12,5 @@ export const FOOTER_LINKS = [
   { label: 'Quem somos', href: '#quem-somos' },
   { label: 'Aplicações', href: '#aplicacoes' },
   { label: 'Estrutura', href: '#estrutura' },
+  { label: 'Nossa história', href: '#historia' },
 ]

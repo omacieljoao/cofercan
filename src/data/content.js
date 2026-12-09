@@ -50,8 +50,8 @@ export const APPLICATIONS = [
 
 export const LOGISTICS_STEPS = [
   {
-    title: 'ESTOQUE E DISTRIBUIÇÃO',
-    text: 'Variedade de produtos siderúrgicos, bitolas e perfis para atender a necessidade do seu projeto.',
+    title: 'ESTOQUE E TREFILAÇÃO',
+    text: 'Estoque de produtos siderúrgicos e trefilação na unidade de Esteio, com bitolas e perfis para o seu projeto.',
   },
   {
     title: 'FROTA E LOGÍSTICA',
@@ -65,4 +65,13 @@ export const LOGISTICS_STEPS = [
     title: 'ORÇAMENTO PRECISO',
     text: 'Ajudamos a definir quantidades e especificações para evitar desperdícios no canteiro de obras.',
   },
+]
+
+export const HISTORY_PHOTOS = [
+  { image: 'historia-01', width: 825, height: 540, alt: 'Antigo galpão da Cofercan à beira da estrada' },
+  { image: 'historia-02', width: 812, height: 540, alt: 'Fotografia antiga da fachada da Cofercan' },
+  { image: 'historia-03', width: 825, height: 540, alt: 'Antiga fachada da Cofercan Ferros' },
+  { image: 'historia-04', width: 825, height: 540, alt: 'Antiga fachada amarela da Cofercan à beira da rodovia' },
+  { image: 'historia-05', width: 825, height: 540, alt: 'Vista aérea antiga das instalações da Cofercan' },
+  { image: 'historia-06', width: 812, height: 540, alt: 'Registro histórico da trajetória da Cofercan' },
 ]
