@@ -35,7 +35,7 @@
 
 .header__logo {
   width: auto;
-  height: 2.5rem;
+  height: 2.875rem;
   padding: 0.25rem;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 0.25rem;
@@ -125,7 +125,7 @@
 
 @media (min-width: 640px) {
   .header__logo {
-    height: 2.75rem;
+    height: 3.25rem;
   }
 
   .header__nav {

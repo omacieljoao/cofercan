@@ -1,0 +1,55 @@
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready [data-reveal]:not(.is-visible) {
+    opacity: 0;
+  }
+
+  .reveal-ready [data-reveal='up']:not(.is-visible) {
+    translate: 0 2rem;
+  }
+
+  .reveal-ready [data-reveal='left']:not(.is-visible) {
+    translate: -2rem 0;
+  }
+
+  .reveal-ready [data-reveal='right']:not(.is-visible) {
+    translate: 2rem 0;
+  }
+
+  .reveal-ready [data-reveal='zoom']:not(.is-visible) {
+    scale: 0.94;
+  }
+
+  .reveal-ready [data-reveal].is-visible {
+    animation: reveal-in 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) var(--reveal-delay, 0ms) backwards;
+  }
+
+  .reveal-ready [data-reveal='up'].is-visible {
+    --reveal-from: 0 2rem;
+  }
+
+  .reveal-ready [data-reveal='left'].is-visible {
+    --reveal-from: -2rem 0;
+  }
+
+  .reveal-ready [data-reveal='right'].is-visible {
+    --reveal-from: 2rem 0;
+  }
+
+  .reveal-ready [data-reveal='zoom'].is-visible {
+    --reveal-scale: 0.94;
+  }
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    translate: var(--reveal-from, 0 0);
+    scale: var(--reveal-scale, 1);
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+}
