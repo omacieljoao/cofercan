@@ -2,16 +2,12 @@ import images from '../../images'
 import { buildWhatsAppUrl } from '../../utils/whatsapp'
 import './ProductCard.css'
 
-function ProductCard({ product, index }) {
-  const number = String(index + 1).padStart(2, '0')
+function ProductCard({ product }) {
   const whatsappUrl = buildWhatsAppUrl(`Olá, gostaria de orçar ${product.quoteName}`)
 
   return (
     <article className="product-card">
       <div className="product-card__body">
-        <span className="product-card__number" aria-hidden="true">
-          {number}
-        </span>
         <div className="product-card__media">
           <img
             className="product-card__image"

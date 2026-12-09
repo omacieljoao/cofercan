@@ -14,18 +14,12 @@ function Products() {
               A SOLUÇÃO CERTA EM AÇO COM SUPORTE TÉCNICO
             </h2>
           </div>
-          <a className="products__all" href="#orcamento">
-            <span>VER TODOS OS PRODUTOS</span>
-            <span className="products__all-arrow" aria-hidden="true">
-              →
-            </span>
-          </a>
         </header>
 
         <ul className="products__list">
-          {PRODUCTS.map((product, index) => (
+          {PRODUCTS.map((product) => (
             <li className="products__item" key={product.id}>
-              <ProductCard product={product} index={index} />
+              <ProductCard product={product} />
             </li>
           ))}
         </ul>

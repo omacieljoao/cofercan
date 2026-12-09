@@ -1,20 +1,20 @@
 export const PRODUCTS = [
   {
     id: 'telhas-metalicas',
-    title: 'TELHAS METÁLICAS TP-40',
-    alt: 'Telhas metálicas TP-40 Cofercan',
+    title: 'TELHAS METÁLICAS E TERMOACÚSTICAS',
+    alt: 'Telhas metálicas e termoacústicas Cofercan',
     description:
-      'Resistência e alto desempenho para coberturas industriais, residenciais e comerciais com encaixe preciso.',
+      'Telhas metálicas TP-40 e telhas termoacústicas (sanduíche) para coberturas industriais, residenciais e comerciais, com conforto térmico e acústico.',
     image: 'produto-telhas-metalicas',
-    quoteName: 'Telhas Metálicas',
+    quoteName: 'Telhas Metálicas e Termoacústicas',
   },
   {
-    id: 'telhas-termoacusticas',
-    title: 'TELHAS TERMOACÚSTICAS (SANDUÍCHE)',
-    alt: 'Telhas termoacústicas sanduíche Cofercan',
-    description: 'Conforto térmico e expressiva redução de ruídos com núcleo em EPS ou PU para máxima eficiência.',
-    image: 'produto-telhas-termoacusticas',
-    quoteName: 'Telhas Termoacústicas',
+    id: 'trefilacao',
+    title: 'TREFILAÇÃO',
+    alt: 'Barra de aço trefilada em linha de produção da Cofercan',
+    description: 'Fios, barras e vergalhões trefilados na unidade de Esteio, com precisão dimensional e acabamento uniforme.',
+    image: 'produto-trefilacao',
+    quoteName: 'Trefilação',
   },
   {
     id: 'tubos-aco',
@@ -30,7 +30,7 @@ export const PRODUCTS = [
     title: 'LINHA INDUSTRIAL',
     alt: 'Cantoneiras de aço empilhadas no estoque da Cofercan',
     description:
-      'Vigas, cantoneiras, barras chatas, ferros redondos laminados e trefilados para estruturas, galpões e indústria.',
+      'Vigas, cantoneiras, barras chatas e ferros redondos laminados para estruturas, galpões e indústria.',
     image: 'produto-linha-industrial',
     quoteName: 'Linha Industrial (vigas, cantoneiras, barras e ferros)',
   },

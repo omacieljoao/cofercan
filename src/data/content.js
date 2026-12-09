@@ -19,8 +19,8 @@ export function getStats() {
 }
 
 export const QUOTE_PRODUCTS = [
-  { value: 'Telhas Metálicas TP-40 / Onduladas', label: 'Telhas Metálicas' },
-  { value: 'Telhas Termoacústicas', label: 'Telhas Termoacústicas' },
+  { value: 'Telhas Metálicas e Termoacústicas', label: 'Telhas Metálicas e Termoacústicas' },
+  { value: 'Trefilação', label: 'Trefilação' },
   { value: 'Tubos de Aço (Quadrado/Redondo/Retangular)', label: 'Tubos de Aço' },
   { value: 'Linha Industrial (Vigas, Cantoneiras, Barras e Ferros)', label: 'Linha Industrial' },
   { value: 'Chapas de Aço', label: 'Chapas de Aço' },
